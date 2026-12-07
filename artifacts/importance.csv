@@ -1,0 +1,406 @@
+station,horizon,feature,importance
+Bengaluru - Peenya Bengaluru CPCB,1,aqi,0.438800573348999
+Bengaluru - Peenya Bengaluru CPCB,1,aqi_lag1,0.12514153122901917
+Bengaluru - Peenya Bengaluru CPCB,1,aqi_lag2,0.025057286024093628
+Bengaluru - Peenya Bengaluru CPCB,1,aqi_lag3,0.026794763281941414
+Bengaluru - Peenya Bengaluru CPCB,1,aqi_lag6,0.02415689267218113
+Bengaluru - Peenya Bengaluru CPCB,1,aqi_lag12,0.021817075088620186
+Bengaluru - Peenya Bengaluru CPCB,1,aqi_lag24,0.03210095316171646
+Bengaluru - Peenya Bengaluru CPCB,1,aqi_lag48,0.02299066074192524
+Bengaluru - Peenya Bengaluru CPCB,1,aqi_r6,0.08351578563451767
+Bengaluru - Peenya Bengaluru CPCB,1,aqi_r24,0.03609059378504753
+Bengaluru - Peenya Bengaluru CPCB,1,aqi_s24,0.03111199475824833
+Bengaluru - Peenya Bengaluru CPCB,1,hr_sin,0.051780011504888535
+Bengaluru - Peenya Bengaluru CPCB,1,hr_cos,0.03105507604777813
+Bengaluru - Peenya Bengaluru CPCB,1,dow,0.024844903498888016
+Bengaluru - Peenya Bengaluru CPCB,1,month,0.02474193461239338
+Bengaluru - Peenya Bengaluru CPCB,6,aqi,0.053018029779195786
+Bengaluru - Peenya Bengaluru CPCB,6,aqi_lag1,0.03803781047463417
+Bengaluru - Peenya Bengaluru CPCB,6,aqi_lag2,0.03518375754356384
+Bengaluru - Peenya Bengaluru CPCB,6,aqi_lag3,0.03801940381526947
+Bengaluru - Peenya Bengaluru CPCB,6,aqi_lag6,0.04355429857969284
+Bengaluru - Peenya Bengaluru CPCB,6,aqi_lag12,0.050375837832689285
+Bengaluru - Peenya Bengaluru CPCB,6,aqi_lag24,0.04319298639893532
+Bengaluru - Peenya Bengaluru CPCB,6,aqi_lag48,0.0459027960896492
+Bengaluru - Peenya Bengaluru CPCB,6,aqi_r6,0.053241755813360214
+Bengaluru - Peenya Bengaluru CPCB,6,aqi_r24,0.21910341084003448
+Bengaluru - Peenya Bengaluru CPCB,6,aqi_s24,0.07025102525949478
+Bengaluru - Peenya Bengaluru CPCB,6,hr_sin,0.09544912725687027
+Bengaluru - Peenya Bengaluru CPCB,6,hr_cos,0.09600568562746048
+Bengaluru - Peenya Bengaluru CPCB,6,dow,0.05508105084300041
+Bengaluru - Peenya Bengaluru CPCB,6,month,0.06358298659324646
+Bengaluru - Peenya Bengaluru CPCB,24,aqi,0.16329863667488098
+Bengaluru - Peenya Bengaluru CPCB,24,aqi_lag1,0.08182819187641144
+Bengaluru - Peenya Bengaluru CPCB,24,aqi_lag2,0.03869222104549408
+Bengaluru - Peenya Bengaluru CPCB,24,aqi_lag3,0.04264986887574196
+Bengaluru - Peenya Bengaluru CPCB,24,aqi_lag6,0.04130983725190163
+Bengaluru - Peenya Bengaluru CPCB,24,aqi_lag12,0.043965570628643036
+Bengaluru - Peenya Bengaluru CPCB,24,aqi_lag24,0.09423674643039703
+Bengaluru - Peenya Bengaluru CPCB,24,aqi_lag48,0.0687420442700386
+Bengaluru - Peenya Bengaluru CPCB,24,aqi_r6,0.06896932423114777
+Bengaluru - Peenya Bengaluru CPCB,24,aqi_r24,0.05893063172698021
+Bengaluru - Peenya Bengaluru CPCB,24,aqi_s24,0.06177055090665817
+Bengaluru - Peenya Bengaluru CPCB,24,hr_sin,0.07122846692800522
+Bengaluru - Peenya Bengaluru CPCB,24,hr_cos,0.04664912819862366
+Bengaluru - Peenya Bengaluru CPCB,24,dow,0.05953342095017433
+Bengaluru - Peenya Bengaluru CPCB,24,month,0.05819537490606308
+Chennai - Velachery Res. Area Chennai CPCB,1,aqi,0.41869133710861206
+Chennai - Velachery Res. Area Chennai CPCB,1,aqi_lag1,0.09712190926074982
+Chennai - Velachery Res. Area Chennai CPCB,1,aqi_lag2,0.025969382375478745
+Chennai - Velachery Res. Area Chennai CPCB,1,aqi_lag3,0.028057990595698357
+Chennai - Velachery Res. Area Chennai CPCB,1,aqi_lag6,0.02519352175295353
+Chennai - Velachery Res. Area Chennai CPCB,1,aqi_lag12,0.022704677656292915
+Chennai - Velachery Res. Area Chennai CPCB,1,aqi_lag24,0.03039521910250187
+Chennai - Velachery Res. Area Chennai CPCB,1,aqi_lag48,0.022997256368398666
+Chennai - Velachery Res. Area Chennai CPCB,1,aqi_r6,0.15761037170886993
+Chennai - Velachery Res. Area Chennai CPCB,1,aqi_r24,0.03592713922262192
+Chennai - Velachery Res. Area Chennai CPCB,1,aqi_s24,0.027019064873456955
+Chennai - Velachery Res. Area Chennai CPCB,1,hr_sin,0.029225120320916176
+Chennai - Velachery Res. Area Chennai CPCB,1,hr_cos,0.031877245754003525
+Chennai - Velachery Res. Area Chennai CPCB,1,dow,0.01958654262125492
+Chennai - Velachery Res. Area Chennai CPCB,1,month,0.027623292058706284
+Chennai - Velachery Res. Area Chennai CPCB,6,aqi,0.05872979760169983
+Chennai - Velachery Res. Area Chennai CPCB,6,aqi_lag1,0.032675888389348984
+Chennai - Velachery Res. Area Chennai CPCB,6,aqi_lag2,0.029808498919010162
+Chennai - Velachery Res. Area Chennai CPCB,6,aqi_lag3,0.037896424531936646
+Chennai - Velachery Res. Area Chennai CPCB,6,aqi_lag6,0.037134770303964615
+Chennai - Velachery Res. Area Chennai CPCB,6,aqi_lag12,0.040855009108781815
+Chennai - Velachery Res. Area Chennai CPCB,6,aqi_lag24,0.03995582088828087
+Chennai - Velachery Res. Area Chennai CPCB,6,aqi_lag48,0.04121987894177437
+Chennai - Velachery Res. Area Chennai CPCB,6,aqi_r6,0.07936038076877594
+Chennai - Velachery Res. Area Chennai CPCB,6,aqi_r24,0.3298116624355316
+Chennai - Velachery Res. Area Chennai CPCB,6,aqi_s24,0.049218617379665375
+Chennai - Velachery Res. Area Chennai CPCB,6,hr_sin,0.06098678335547447
+Chennai - Velachery Res. Area Chennai CPCB,6,hr_cos,0.054885976016521454
+Chennai - Velachery Res. Area Chennai CPCB,6,dow,0.04544059559702873
+Chennai - Velachery Res. Area Chennai CPCB,6,month,0.06201993674039841
+Chennai - Velachery Res. Area Chennai CPCB,24,aqi,0.13180239498615265
+Chennai - Velachery Res. Area Chennai CPCB,24,aqi_lag1,0.042438387870788574
+Chennai - Velachery Res. Area Chennai CPCB,24,aqi_lag2,0.040949854999780655
+Chennai - Velachery Res. Area Chennai CPCB,24,aqi_lag3,0.03609878942370415
+Chennai - Velachery Res. Area Chennai CPCB,24,aqi_lag6,0.03904770314693451
+Chennai - Velachery Res. Area Chennai CPCB,24,aqi_lag12,0.04323476180434227
+Chennai - Velachery Res. Area Chennai CPCB,24,aqi_lag24,0.0549190454185009
+Chennai - Velachery Res. Area Chennai CPCB,24,aqi_lag48,0.05146300792694092
+Chennai - Velachery Res. Area Chennai CPCB,24,aqi_r6,0.232634037733078
+Chennai - Velachery Res. Area Chennai CPCB,24,aqi_r24,0.06571070849895477
+Chennai - Velachery Res. Area Chennai CPCB,24,aqi_s24,0.049924690276384354
+Chennai - Velachery Res. Area Chennai CPCB,24,hr_sin,0.04178513586521149
+Chennai - Velachery Res. Area Chennai CPCB,24,hr_cos,0.04346276447176933
+Chennai - Velachery Res. Area Chennai CPCB,24,dow,0.06020951643586159
+Chennai - Velachery Res. Area Chennai CPCB,24,month,0.06631926447153091
+Delhi - DTU Delhi CPCB,1,aqi,0.5681271553039551
+Delhi - DTU Delhi CPCB,1,aqi_lag1,0.16318394243717194
+Delhi - DTU Delhi CPCB,1,aqi_lag2,0.010193275287747383
+Delhi - DTU Delhi CPCB,1,aqi_lag3,0.009637800045311451
+Delhi - DTU Delhi CPCB,1,aqi_lag6,0.007450895383954048
+Delhi - DTU Delhi CPCB,1,aqi_lag12,0.008673503994941711
+Delhi - DTU Delhi CPCB,1,aqi_lag24,0.019888821989297867
+Delhi - DTU Delhi CPCB,1,aqi_lag48,0.008261227048933506
+Delhi - DTU Delhi CPCB,1,aqi_r6,0.10612884908914566
+Delhi - DTU Delhi CPCB,1,aqi_r24,0.024644775316119194
+Delhi - DTU Delhi CPCB,1,aqi_s24,0.008593126200139523
+Delhi - DTU Delhi CPCB,1,hr_sin,0.016449997201561928
+Delhi - DTU Delhi CPCB,1,hr_cos,0.030218705534934998
+Delhi - DTU Delhi CPCB,1,dow,0.007318551652133465
+Delhi - DTU Delhi CPCB,1,month,0.011229360476136208
+Delhi - DTU Delhi CPCB,6,aqi,0.08529174327850342
+Delhi - DTU Delhi CPCB,6,aqi_lag1,0.016745086759328842
+Delhi - DTU Delhi CPCB,6,aqi_lag2,0.015493239276111126
+Delhi - DTU Delhi CPCB,6,aqi_lag3,0.017748555168509483
+Delhi - DTU Delhi CPCB,6,aqi_lag6,0.02447960525751114
+Delhi - DTU Delhi CPCB,6,aqi_lag12,0.02988605387508869
+Delhi - DTU Delhi CPCB,6,aqi_lag24,0.01800227165222168
+Delhi - DTU Delhi CPCB,6,aqi_lag48,0.015429746359586716
+Delhi - DTU Delhi CPCB,6,aqi_r6,0.027408400550484657
+Delhi - DTU Delhi CPCB,6,aqi_r24,0.4722534120082855
+Delhi - DTU Delhi CPCB,6,aqi_s24,0.023484129458665848
+Delhi - DTU Delhi CPCB,6,hr_sin,0.07536724954843521
+Delhi - DTU Delhi CPCB,6,hr_cos,0.11289713531732559
+Delhi - DTU Delhi CPCB,6,dow,0.015803903341293335
+Delhi - DTU Delhi CPCB,6,month,0.04970946162939072
+Delhi - DTU Delhi CPCB,24,aqi,0.38576164841651917
+Delhi - DTU Delhi CPCB,24,aqi_lag1,0.14994044601917267
+Delhi - DTU Delhi CPCB,24,aqi_lag2,0.018749864771962166
+Delhi - DTU Delhi CPCB,24,aqi_lag3,0.016690745949745178
+Delhi - DTU Delhi CPCB,24,aqi_lag6,0.01616431586444378
+Delhi - DTU Delhi CPCB,24,aqi_lag12,0.016974588856101036
+Delhi - DTU Delhi CPCB,24,aqi_lag24,0.05131535604596138
+Delhi - DTU Delhi CPCB,24,aqi_lag48,0.028005704283714294
+Delhi - DTU Delhi CPCB,24,aqi_r6,0.10122865438461304
+Delhi - DTU Delhi CPCB,24,aqi_r24,0.05696742609143257
+Delhi - DTU Delhi CPCB,24,aqi_s24,0.022209232673048973
+Delhi - DTU Delhi CPCB,24,hr_sin,0.031555332243442535
+Delhi - DTU Delhi CPCB,24,hr_cos,0.023030368611216545
+Delhi - DTU Delhi CPCB,24,dow,0.022915134206414223
+Delhi - DTU Delhi CPCB,24,month,0.05849117413163185
+Delhi - Shadipur Delhi CPCB,1,aqi,0.5705682635307312
+Delhi - Shadipur Delhi CPCB,1,aqi_lag1,0.149997279047966
+Delhi - Shadipur Delhi CPCB,1,aqi_lag2,0.010664730332791805
+Delhi - Shadipur Delhi CPCB,1,aqi_lag3,0.01052329782396555
+Delhi - Shadipur Delhi CPCB,1,aqi_lag6,0.008162247948348522
+Delhi - Shadipur Delhi CPCB,1,aqi_lag12,0.008196520619094372
+Delhi - Shadipur Delhi CPCB,1,aqi_lag24,0.012106221169233322
+Delhi - Shadipur Delhi CPCB,1,aqi_lag48,0.00836184062063694
+Delhi - Shadipur Delhi CPCB,1,aqi_r6,0.11776579916477203
+Delhi - Shadipur Delhi CPCB,1,aqi_r24,0.02683175727725029
+Delhi - Shadipur Delhi CPCB,1,aqi_s24,0.009543925523757935
+Delhi - Shadipur Delhi CPCB,1,hr_sin,0.02334861271083355
+Delhi - Shadipur Delhi CPCB,1,hr_cos,0.026910755783319473
+Delhi - Shadipur Delhi CPCB,1,dow,0.007136055734008551
+Delhi - Shadipur Delhi CPCB,1,month,0.009882692247629166
+Delhi - Shadipur Delhi CPCB,6,aqi,0.05083422735333443
+Delhi - Shadipur Delhi CPCB,6,aqi_lag1,0.015874721109867096
+Delhi - Shadipur Delhi CPCB,6,aqi_lag2,0.01604032702744007
+Delhi - Shadipur Delhi CPCB,6,aqi_lag3,0.015411034226417542
+Delhi - Shadipur Delhi CPCB,6,aqi_lag6,0.022662954404950142
+Delhi - Shadipur Delhi CPCB,6,aqi_lag12,0.017926527187228203
+Delhi - Shadipur Delhi CPCB,6,aqi_lag24,0.021753115579485893
+Delhi - Shadipur Delhi CPCB,6,aqi_lag48,0.016576815396547318
+Delhi - Shadipur Delhi CPCB,6,aqi_r6,0.08498159795999527
+Delhi - Shadipur Delhi CPCB,6,aqi_r24,0.5111465454101562
+Delhi - Shadipur Delhi CPCB,6,aqi_s24,0.021951138973236084
+Delhi - Shadipur Delhi CPCB,6,hr_sin,0.08423937112092972
+Delhi - Shadipur Delhi CPCB,6,hr_cos,0.06138506159186363
+Delhi - Shadipur Delhi CPCB,6,dow,0.01845509372651577
+Delhi - Shadipur Delhi CPCB,6,month,0.04076150432229042
+Delhi - Shadipur Delhi CPCB,24,aqi,0.3637606203556061
+Delhi - Shadipur Delhi CPCB,24,aqi_lag1,0.10631990432739258
+Delhi - Shadipur Delhi CPCB,24,aqi_lag2,0.018481144681572914
+Delhi - Shadipur Delhi CPCB,24,aqi_lag3,0.018556252121925354
+Delhi - Shadipur Delhi CPCB,24,aqi_lag6,0.018994072452187538
+Delhi - Shadipur Delhi CPCB,24,aqi_lag12,0.020215192809700966
+Delhi - Shadipur Delhi CPCB,24,aqi_lag24,0.030158216133713722
+Delhi - Shadipur Delhi CPCB,24,aqi_lag48,0.028883052989840508
+Delhi - Shadipur Delhi CPCB,24,aqi_r6,0.12513554096221924
+Delhi - Shadipur Delhi CPCB,24,aqi_r24,0.07304476946592331
+Delhi - Shadipur Delhi CPCB,24,aqi_s24,0.02545679546892643
+Delhi - Shadipur Delhi CPCB,24,hr_sin,0.030795691534876823
+Delhi - Shadipur Delhi CPCB,24,hr_cos,0.0342424176633358
+Delhi - Shadipur Delhi CPCB,24,dow,0.030141081660985947
+Delhi - Shadipur Delhi CPCB,24,month,0.0758151113986969
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,1,aqi,0.5455389022827148
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,1,aqi_lag1,0.17136506736278534
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,1,aqi_lag2,0.008282613940536976
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,1,aqi_lag3,0.008508928120136261
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,1,aqi_lag6,0.006799975410103798
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,1,aqi_lag12,0.008127393200993538
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,1,aqi_lag24,0.01207706518471241
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,1,aqi_lag48,0.007074844092130661
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,1,aqi_r6,0.10945861041545868
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,1,aqi_r24,0.03607058525085449
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,1,aqi_s24,0.01676131784915924
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,1,hr_sin,0.02937314100563526
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,1,hr_cos,0.02565300092101097
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,1,dow,0.005554730538278818
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,1,month,0.009353892877697945
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,6,aqi,0.0803370401263237
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,6,aqi_lag1,0.014738697558641434
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,6,aqi_lag2,0.012214853428304195
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,6,aqi_lag3,0.012764655984938145
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,6,aqi_lag6,0.01738440990447998
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,6,aqi_lag12,0.021527810022234917
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,6,aqi_lag24,0.017897892743349075
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,6,aqi_lag48,0.01491120271384716
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,6,aqi_r6,0.034714970737695694
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,6,aqi_r24,0.5675696134567261
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,6,aqi_s24,0.025673452764749527
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,6,hr_sin,0.06336525082588196
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,6,hr_cos,0.06837498396635056
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,6,dow,0.014963950030505657
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,6,month,0.033561162650585175
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,24,aqi,0.42136722803115845
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,24,aqi_lag1,0.03754279017448425
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,24,aqi_lag2,0.01891825720667839
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,24,aqi_lag3,0.015057933516800404
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,24,aqi_lag6,0.015107988379895687
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,24,aqi_lag12,0.016016067937016487
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,24,aqi_lag24,0.037812743335962296
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,24,aqi_lag48,0.02355789951980114
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,24,aqi_r6,0.22277003526687622
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,24,aqi_r24,0.06733764708042145
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,24,aqi_s24,0.02158987708389759
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,24,hr_sin,0.023577960208058357
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,24,hr_cos,0.02288413606584072
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,24,dow,0.02039998583495617
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,24,month,0.036059439182281494
+Kolkata - Victoria Kolkata WBPCB,1,aqi,0.5570233464241028
+Kolkata - Victoria Kolkata WBPCB,1,aqi_lag1,0.18073344230651855
+Kolkata - Victoria Kolkata WBPCB,1,aqi_lag2,0.016779031604528427
+Kolkata - Victoria Kolkata WBPCB,1,aqi_lag3,0.006241283379495144
+Kolkata - Victoria Kolkata WBPCB,1,aqi_lag6,0.004271924030035734
+Kolkata - Victoria Kolkata WBPCB,1,aqi_lag12,0.003822780679911375
+Kolkata - Victoria Kolkata WBPCB,1,aqi_lag24,0.006571036297827959
+Kolkata - Victoria Kolkata WBPCB,1,aqi_lag48,0.0038632762152701616
+Kolkata - Victoria Kolkata WBPCB,1,aqi_r6,0.16797427833080292
+Kolkata - Victoria Kolkata WBPCB,1,aqi_r24,0.013423946686089039
+Kolkata - Victoria Kolkata WBPCB,1,aqi_s24,0.004761176183819771
+Kolkata - Victoria Kolkata WBPCB,1,hr_sin,0.009700455702841282
+Kolkata - Victoria Kolkata WBPCB,1,hr_cos,0.015951592475175858
+Kolkata - Victoria Kolkata WBPCB,1,dow,0.004532200749963522
+Kolkata - Victoria Kolkata WBPCB,1,month,0.004350267816334963
+Kolkata - Victoria Kolkata WBPCB,6,aqi,0.10196227580308914
+Kolkata - Victoria Kolkata WBPCB,6,aqi_lag1,0.01703749969601631
+Kolkata - Victoria Kolkata WBPCB,6,aqi_lag2,0.011245215311646461
+Kolkata - Victoria Kolkata WBPCB,6,aqi_lag3,0.01280956994742155
+Kolkata - Victoria Kolkata WBPCB,6,aqi_lag6,0.015265376307070255
+Kolkata - Victoria Kolkata WBPCB,6,aqi_lag12,0.016702979803085327
+Kolkata - Victoria Kolkata WBPCB,6,aqi_lag24,0.013178871013224125
+Kolkata - Victoria Kolkata WBPCB,6,aqi_lag48,0.011312240734696388
+Kolkata - Victoria Kolkata WBPCB,6,aqi_r6,0.027213236317038536
+Kolkata - Victoria Kolkata WBPCB,6,aqi_r24,0.5680555105209351
+Kolkata - Victoria Kolkata WBPCB,6,aqi_s24,0.015656346455216408
+Kolkata - Victoria Kolkata WBPCB,6,hr_sin,0.07124150544404984
+Kolkata - Victoria Kolkata WBPCB,6,hr_cos,0.07856494933366776
+Kolkata - Victoria Kolkata WBPCB,6,dow,0.013432585634291172
+Kolkata - Victoria Kolkata WBPCB,6,month,0.02632184699177742
+Kolkata - Victoria Kolkata WBPCB,24,aqi,0.3901066482067108
+Kolkata - Victoria Kolkata WBPCB,24,aqi_lag1,0.059850044548511505
+Kolkata - Victoria Kolkata WBPCB,24,aqi_lag2,0.021602293476462364
+Kolkata - Victoria Kolkata WBPCB,24,aqi_lag3,0.012528466060757637
+Kolkata - Victoria Kolkata WBPCB,24,aqi_lag6,0.01201614085584879
+Kolkata - Victoria Kolkata WBPCB,24,aqi_lag12,0.012086170725524426
+Kolkata - Victoria Kolkata WBPCB,24,aqi_lag24,0.02290842868387699
+Kolkata - Victoria Kolkata WBPCB,24,aqi_lag48,0.01863127015531063
+Kolkata - Victoria Kolkata WBPCB,24,aqi_r6,0.29182741045951843
+Kolkata - Victoria Kolkata WBPCB,24,aqi_r24,0.045239441096782684
+Kolkata - Victoria Kolkata WBPCB,24,aqi_s24,0.017699003219604492
+Kolkata - Victoria Kolkata WBPCB,24,hr_sin,0.019838448613882065
+Kolkata - Victoria Kolkata WBPCB,24,hr_cos,0.021531756967306137
+Kolkata - Victoria Kolkata WBPCB,24,dow,0.020769761875271797
+Kolkata - Victoria Kolkata WBPCB,24,month,0.03336472436785698
+Lucknow - Talkatora District Industries Center Lucknow CPCB,1,aqi,0.55063796043396
+Lucknow - Talkatora District Industries Center Lucknow CPCB,1,aqi_lag1,0.1674993932247162
+Lucknow - Talkatora District Industries Center Lucknow CPCB,1,aqi_lag2,0.011226656846702099
+Lucknow - Talkatora District Industries Center Lucknow CPCB,1,aqi_lag3,0.011526741087436676
+Lucknow - Talkatora District Industries Center Lucknow CPCB,1,aqi_lag6,0.008324741385877132
+Lucknow - Talkatora District Industries Center Lucknow CPCB,1,aqi_lag12,0.008223922923207283
+Lucknow - Talkatora District Industries Center Lucknow CPCB,1,aqi_lag24,0.010687917470932007
+Lucknow - Talkatora District Industries Center Lucknow CPCB,1,aqi_lag48,0.008876238949596882
+Lucknow - Talkatora District Industries Center Lucknow CPCB,1,aqi_r6,0.13050635159015656
+Lucknow - Talkatora District Industries Center Lucknow CPCB,1,aqi_r24,0.0255753006786108
+Lucknow - Talkatora District Industries Center Lucknow CPCB,1,aqi_s24,0.008966827765107155
+Lucknow - Talkatora District Industries Center Lucknow CPCB,1,hr_sin,0.021696509793400764
+Lucknow - Talkatora District Industries Center Lucknow CPCB,1,hr_cos,0.018247466534376144
+Lucknow - Talkatora District Industries Center Lucknow CPCB,1,dow,0.007705613970756531
+Lucknow - Talkatora District Industries Center Lucknow CPCB,1,month,0.010298342444002628
+Lucknow - Talkatora District Industries Center Lucknow CPCB,6,aqi,0.05900456756353378
+Lucknow - Talkatora District Industries Center Lucknow CPCB,6,aqi_lag1,0.015679998323321342
+Lucknow - Talkatora District Industries Center Lucknow CPCB,6,aqi_lag2,0.014661612920463085
+Lucknow - Talkatora District Industries Center Lucknow CPCB,6,aqi_lag3,0.014827944338321686
+Lucknow - Talkatora District Industries Center Lucknow CPCB,6,aqi_lag6,0.019294075667858124
+Lucknow - Talkatora District Industries Center Lucknow CPCB,6,aqi_lag12,0.017608633264899254
+Lucknow - Talkatora District Industries Center Lucknow CPCB,6,aqi_lag24,0.01761665940284729
+Lucknow - Talkatora District Industries Center Lucknow CPCB,6,aqi_lag48,0.01771700568497181
+Lucknow - Talkatora District Industries Center Lucknow CPCB,6,aqi_r6,0.08034099638462067
+Lucknow - Talkatora District Industries Center Lucknow CPCB,6,aqi_r24,0.5374011397361755
+Lucknow - Talkatora District Industries Center Lucknow CPCB,6,aqi_s24,0.021681075915694237
+Lucknow - Talkatora District Industries Center Lucknow CPCB,6,hr_sin,0.08668319880962372
+Lucknow - Talkatora District Industries Center Lucknow CPCB,6,hr_cos,0.0434795580804348
+Lucknow - Talkatora District Industries Center Lucknow CPCB,6,dow,0.019271165132522583
+Lucknow - Talkatora District Industries Center Lucknow CPCB,6,month,0.0347323901951313
+Lucknow - Talkatora District Industries Center Lucknow CPCB,24,aqi,0.36172762513160706
+Lucknow - Talkatora District Industries Center Lucknow CPCB,24,aqi_lag1,0.03797319158911705
+Lucknow - Talkatora District Industries Center Lucknow CPCB,24,aqi_lag2,0.016067685559391975
+Lucknow - Talkatora District Industries Center Lucknow CPCB,24,aqi_lag3,0.016980638727545738
+Lucknow - Talkatora District Industries Center Lucknow CPCB,24,aqi_lag6,0.016929080709815025
+Lucknow - Talkatora District Industries Center Lucknow CPCB,24,aqi_lag12,0.018484821543097496
+Lucknow - Talkatora District Industries Center Lucknow CPCB,24,aqi_lag24,0.03486726060509682
+Lucknow - Talkatora District Industries Center Lucknow CPCB,24,aqi_lag48,0.0292366910725832
+Lucknow - Talkatora District Industries Center Lucknow CPCB,24,aqi_r6,0.16323783993721008
+Lucknow - Talkatora District Industries Center Lucknow CPCB,24,aqi_r24,0.1331052929162979
+Lucknow - Talkatora District Industries Center Lucknow CPCB,24,aqi_s24,0.024254022166132927
+Lucknow - Talkatora District Industries Center Lucknow CPCB,24,hr_sin,0.025882255285978317
+Lucknow - Talkatora District Industries Center Lucknow CPCB,24,hr_cos,0.037304822355508804
+Lucknow - Talkatora District Industries Center Lucknow CPCB,24,dow,0.02994057536125183
+Lucknow - Talkatora District Industries Center Lucknow CPCB,24,month,0.05400816723704338
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,1,aqi,0.5369970202445984
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,1,aqi_lag1,0.16790060698986053
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,1,aqi_lag2,0.01633431948721409
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,1,aqi_lag3,0.017951974645256996
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,1,aqi_lag6,0.01013261079788208
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,1,aqi_lag12,0.00949450396001339
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,1,aqi_lag24,0.017498813569545746
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,1,aqi_lag48,0.010774526745080948
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,1,aqi_r6,0.12640711665153503
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,1,aqi_r24,0.026155740022659302
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,1,aqi_s24,0.010012634098529816
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,1,hr_sin,0.01343547459691763
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,1,hr_cos,0.01560335885733366
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,1,dow,0.008938107639551163
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,1,month,0.012363214045763016
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,6,aqi,0.09165109694004059
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,6,aqi_lag1,0.024806810542941093
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,6,aqi_lag2,0.02141415886580944
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,6,aqi_lag3,0.021675029769539833
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,6,aqi_lag6,0.027225643396377563
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,6,aqi_lag12,0.026320332661271095
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,6,aqi_lag24,0.02477116324007511
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,6,aqi_lag48,0.02643369324505329
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,6,aqi_r6,0.05417260900139809
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,6,aqi_r24,0.42602136731147766
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,6,aqi_s24,0.02948843501508236
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,6,hr_sin,0.07199076563119888
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,6,hr_cos,0.06964755803346634
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,6,dow,0.031010212376713753
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,6,month,0.05337109416723251
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,24,aqi,0.2928534746170044
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,24,aqi_lag1,0.10746000707149506
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,24,aqi_lag2,0.026347719132900238
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,24,aqi_lag3,0.02496425062417984
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,24,aqi_lag6,0.029830683022737503
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,24,aqi_lag12,0.03129659220576286
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,24,aqi_lag24,0.0592682771384716
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,24,aqi_lag48,0.05935859680175781
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,24,aqi_r6,0.04334556311368942
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,24,aqi_r24,0.08735860884189606
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,24,aqi_s24,0.03717456012964249
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,24,hr_sin,0.03517557308077812
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,24,hr_cos,0.029965855181217194
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,24,dow,0.042522281408309937
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,24,month,0.09307786077260971
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,1,aqi,0.505261242389679
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,1,aqi_lag1,0.14514918625354767
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,1,aqi_lag2,0.01509766560047865
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,1,aqi_lag3,0.015155079774558544
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,1,aqi_lag6,0.014482622966170311
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,1,aqi_lag12,0.014151148498058319
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,1,aqi_lag24,0.014549409039318562
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,1,aqi_lag48,0.011337277479469776
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,1,aqi_r6,0.16166025400161743
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,1,aqi_r24,0.02728092297911644
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,1,aqi_s24,0.012949543073773384
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,1,hr_sin,0.01666771061718464
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,1,hr_cos,0.023209793493151665
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,1,dow,0.009881981648504734
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,1,month,0.013165997341275215
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,6,aqi,0.07880236208438873
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,6,aqi_lag1,0.018498489633202553
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,6,aqi_lag2,0.017921466380357742
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,6,aqi_lag3,0.017086008563637733
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,6,aqi_lag6,0.01789608970284462
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,6,aqi_lag12,0.0177783016115427
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,6,aqi_lag24,0.0186302587389946
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,6,aqi_lag48,0.017635168507695198
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,6,aqi_r6,0.30006226897239685
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,6,aqi_r24,0.3181181848049164
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,6,aqi_s24,0.026835694909095764
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,6,hr_sin,0.051898688077926636
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,6,hr_cos,0.04448647052049637
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,6,dow,0.023140568286180496
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,6,month,0.031209895387291908
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,24,aqi,0.28046679496765137
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,24,aqi_lag1,0.049628619104623795
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,24,aqi_lag2,0.01758582331240177
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,24,aqi_lag3,0.020802078768610954
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,24,aqi_lag6,0.020398393273353577
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,24,aqi_lag12,0.020961811766028404
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,24,aqi_lag24,0.027151472866535187
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,24,aqi_lag48,0.030284414067864418
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,24,aqi_r6,0.3005026578903198
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,24,aqi_r24,0.06691557914018631
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,24,aqi_s24,0.029750719666481018
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,24,hr_sin,0.027119921520352364
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,24,hr_cos,0.026441272348165512
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,24,dow,0.03177620470523834
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,24,month,0.0502142608165741

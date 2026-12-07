@@ -1,0 +1,109 @@
+station,horizon,model,MAE,RMSE,R2,skill_vs_persistence_pct
+Bengaluru - Peenya Bengaluru CPCB,1,Persistence,8.2708,31.8161,0.4953,0.0
+Bengaluru - Peenya Bengaluru CPCB,1,Linear Regression,9.2532,29.7539,0.5586,6.4818
+Bengaluru - Peenya Bengaluru CPCB,1,Random Forest,9.8049,29.9836,0.5518,5.7596
+Bengaluru - Peenya Bengaluru CPCB,1,XGBoost,9.7543,29.0749,0.5786,8.6159
+Bengaluru - Peenya Bengaluru CPCB,6,Persistence,17.2662,44.2722,0.0091,0.0
+Bengaluru - Peenya Bengaluru CPCB,6,Linear Regression,17.1016,34.5872,0.3952,21.876
+Bengaluru - Peenya Bengaluru CPCB,6,Random Forest,18.8418,37.9794,0.2708,14.2138
+Bengaluru - Peenya Bengaluru CPCB,6,XGBoost,18.9997,37.3297,0.2955,15.6813
+Bengaluru - Peenya Bengaluru CPCB,24,Persistence,17.7325,45.0914,-0.0057,0.0
+Bengaluru - Peenya Bengaluru CPCB,24,Linear Regression,19.2949,38.4184,0.2699,14.799
+Bengaluru - Peenya Bengaluru CPCB,24,Random Forest,21.6495,40.7208,0.1798,9.6927
+Bengaluru - Peenya Bengaluru CPCB,24,XGBoost,22.8414,43.3624,0.0699,3.8345
+Chennai - Velachery Res. Area Chennai CPCB,1,Persistence,11.2885,35.0216,0.2035,0.0
+Chennai - Velachery Res. Area Chennai CPCB,1,Linear Regression,11.2246,31.2733,0.3649,10.7026
+Chennai - Velachery Res. Area Chennai CPCB,1,Random Forest,11.2168,29.9692,0.4167,14.4263
+Chennai - Velachery Res. Area Chennai CPCB,1,XGBoost,11.8459,30.4309,0.3986,13.108
+Chennai - Velachery Res. Area Chennai CPCB,6,Persistence,21.0802,43.523,-0.2525,0.0
+Chennai - Velachery Res. Area Chennai CPCB,6,Linear Regression,17.2507,33.8007,0.2446,22.3384
+Chennai - Velachery Res. Area Chennai CPCB,6,Random Forest,18.0714,34.5763,0.2095,20.5564
+Chennai - Velachery Res. Area Chennai CPCB,6,XGBoost,18.1572,34.8444,0.1972,19.9404
+Chennai - Velachery Res. Area Chennai CPCB,24,Persistence,21.6179,46.2157,-0.369,0.0
+Chennai - Velachery Res. Area Chennai CPCB,24,Linear Regression,18.619,36.6274,0.1401,20.7468
+Chennai - Velachery Res. Area Chennai CPCB,24,Random Forest,19.0258,36.9057,0.127,20.1445
+Chennai - Velachery Res. Area Chennai CPCB,24,XGBoost,19.0105,36.6841,0.1375,20.6241
+Delhi - DTU Delhi CPCB,1,Persistence,28.0092,48.5151,0.8492,0.0
+Delhi - DTU Delhi CPCB,1,Linear Regression,28.1096,45.689,0.8662,5.8251
+Delhi - DTU Delhi CPCB,1,Random Forest,27.4396,44.1475,0.8751,9.0024
+Delhi - DTU Delhi CPCB,1,XGBoost,27.0039,43.1751,0.8805,11.0067
+Delhi - DTU Delhi CPCB,6,Persistence,69.3284,101.5812,0.3397,0.0
+Delhi - DTU Delhi CPCB,6,Linear Regression,54.4338,74.7403,0.6426,26.4231
+Delhi - DTU Delhi CPCB,6,Random Forest,51.3923,71.1316,0.6762,29.9757
+Delhi - DTU Delhi CPCB,6,XGBoost,50.8439,70.3243,0.6836,30.7704
+Delhi - DTU Delhi CPCB,24,Persistence,60.493,89.6567,0.4873,0.0
+Delhi - DTU Delhi CPCB,24,Linear Regression,57.2575,79.2538,0.5994,11.603
+Delhi - DTU Delhi CPCB,24,Random Forest,59.0984,81.0529,0.581,9.5964
+Delhi - DTU Delhi CPCB,24,XGBoost,59.1965,81.5488,0.5758,9.0432
+Delhi - Shadipur Delhi CPCB,1,Persistence,34.4697,62.4523,0.771,0.0
+Delhi - Shadipur Delhi CPCB,1,Linear Regression,34.5909,58.0729,0.802,7.0123
+Delhi - Shadipur Delhi CPCB,1,Random Forest,34.1264,56.405,0.8132,9.6831
+Delhi - Shadipur Delhi CPCB,1,XGBoost,33.8982,55.9481,0.8162,10.4147
+Delhi - Shadipur Delhi CPCB,6,Persistence,73.439,104.5258,0.3591,0.0
+Delhi - Shadipur Delhi CPCB,6,Linear Regression,59.7484,80.3629,0.6212,23.1167
+Delhi - Shadipur Delhi CPCB,6,Random Forest,57.7107,78.9484,0.6344,24.47
+Delhi - Shadipur Delhi CPCB,6,XGBoost,56.4481,77.7241,0.6456,25.6412
+Delhi - Shadipur Delhi CPCB,24,Persistence,70.0009,98.7584,0.4284,0.0
+Delhi - Shadipur Delhi CPCB,24,Linear Regression,64.6711,84.5965,0.5806,14.34
+Delhi - Shadipur Delhi CPCB,24,Random Forest,63.9794,84.1537,0.585,14.7883
+Delhi - Shadipur Delhi CPCB,24,XGBoost,64.8055,85.4065,0.5725,13.5198
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,1,Persistence,10.858,17.1058,0.8704,0.0
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,1,Linear Regression,10.8728,16.1217,0.8849,5.7531
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,1,Random Forest,9.8579,14.822,0.9027,13.3514
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,1,XGBoost,9.812,14.7696,0.9034,13.6576
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,6,Persistence,24.4994,33.6257,0.5011,0.0
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,6,Linear Regression,19.6676,25.7718,0.7069,23.3569
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,6,Random Forest,18.42,24.6388,0.7321,26.7262
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,6,XGBoost,18.3433,24.5577,0.7339,26.9674
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,24,Persistence,21.5626,30.5518,0.5886,0.0
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,24,Linear Regression,20.3097,27.3339,0.6707,10.5328
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,24,Random Forest,20.3802,27.4188,0.6687,10.255
+Hyderabad - ICRISAT Patancheru Hyderabad TSPCB,24,XGBoost,20.3816,27.5394,0.6658,9.86
+Kolkata - Victoria Kolkata WBPCB,1,Persistence,11.6421,25.5886,0.923,0.0
+Kolkata - Victoria Kolkata WBPCB,1,Linear Regression,11.8074,24.4308,0.9298,4.5246
+Kolkata - Victoria Kolkata WBPCB,1,Random Forest,11.2303,23.0174,0.9377,10.0482
+Kolkata - Victoria Kolkata WBPCB,1,XGBoost,11.2653,22.789,0.9389,10.9409
+Kolkata - Victoria Kolkata WBPCB,6,Persistence,35.119,57.8874,0.5996,0.0
+Kolkata - Victoria Kolkata WBPCB,6,Linear Regression,29.6585,45.1242,0.7567,22.0483
+Kolkata - Victoria Kolkata WBPCB,6,Random Forest,27.5907,42.2172,0.7871,27.0702
+Kolkata - Victoria Kolkata WBPCB,6,XGBoost,27.0269,41.6235,0.793,28.0957
+Kolkata - Victoria Kolkata WBPCB,24,Persistence,34.2632,55.1103,0.6331,0.0
+Kolkata - Victoria Kolkata WBPCB,24,Linear Regression,33.459,50.1416,0.6963,9.0159
+Kolkata - Victoria Kolkata WBPCB,24,Random Forest,33.1552,49.0496,0.7094,10.9975
+Kolkata - Victoria Kolkata WBPCB,24,XGBoost,33.3225,49.4319,0.7048,10.3036
+Lucknow - Talkatora District Industries Center Lucknow CPCB,1,Persistence,24.4154,45.3578,0.8311,0.0
+Lucknow - Talkatora District Industries Center Lucknow CPCB,1,Linear Regression,24.9446,42.6169,0.8509,6.0428
+Lucknow - Talkatora District Industries Center Lucknow CPCB,1,Random Forest,22.9506,40.2079,0.8673,11.354
+Lucknow - Talkatora District Industries Center Lucknow CPCB,1,XGBoost,23.0743,40.1093,0.868,11.5713
+Lucknow - Talkatora District Industries Center Lucknow CPCB,6,Persistence,68.1639,97.9902,0.2127,0.0
+Lucknow - Talkatora District Industries Center Lucknow CPCB,6,Linear Regression,52.2415,70.7223,0.5899,27.8272
+Lucknow - Talkatora District Industries Center Lucknow CPCB,6,Random Forest,48.5871,67.1831,0.6299,31.439
+Lucknow - Talkatora District Industries Center Lucknow CPCB,6,XGBoost,47.9176,66.4107,0.6384,32.2272
+Lucknow - Talkatora District Industries Center Lucknow CPCB,24,Persistence,58.2146,84.6496,0.4109,0.0
+Lucknow - Talkatora District Industries Center Lucknow CPCB,24,Linear Regression,55.639,75.1119,0.5362,11.2672
+Lucknow - Talkatora District Industries Center Lucknow CPCB,24,Random Forest,55.7737,75.2223,0.5348,11.1368
+Lucknow - Talkatora District Industries Center Lucknow CPCB,24,XGBoost,56.93,77.1183,0.5111,8.897
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,1,Persistence,18.391,31.0071,0.8821,0.0
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,1,Linear Regression,17.9103,29.3877,0.8941,5.2226
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,1,Random Forest,16.5862,27.6952,0.9059,10.6811
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,1,XGBoost,16.3428,27.221,0.9091,12.2104
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,6,Persistence,57.635,82.1188,0.1767,0.0
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,6,Linear Regression,46.0287,63.9149,0.5013,22.1678
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,6,Random Forest,42.8617,60.5382,0.5526,26.2798
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,6,XGBoost,41.8877,59.6363,0.5658,27.378
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,24,Persistence,54.646,78.9138,0.2431,0.0
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,24,Linear Regression,50.1374,69.4807,0.4132,11.9537
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,24,Random Forest,49.7294,68.6617,0.427,12.9916
+Ludhiana - Punjab Agricultural University Ludhiana PPCB,24,XGBoost,49.9877,69.2987,0.4163,12.1843
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,1,Persistence,13.8196,25.7619,0.8067,0.0
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,1,Linear Regression,13.5476,23.7809,0.8353,7.6899
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,1,Random Forest,13.2797,23.5625,0.8383,8.5376
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,1,XGBoost,13.061,23.182,0.8435,10.0144
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,6,Persistence,26.5458,43.9368,0.4399,0.0
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,6,Linear Regression,21.8783,33.6338,0.6718,23.4496
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,6,Random Forest,20.7518,32.7574,0.6887,25.4443
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,6,XGBoost,20.4853,32.9251,0.6855,25.0626
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,24,Persistence,23.1443,38.4497,0.572,0.0
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,24,Linear Regression,21.8135,34.3464,0.6585,10.6718
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,24,Random Forest,22.048,34.8555,0.6483,9.3478
+Mumbai - Chhatrapati Shivaji Intl. Airport (T2) Mumbai MPCB,24,XGBoost,22.5835,36.2302,0.62,5.7725
